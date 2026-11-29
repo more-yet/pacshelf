@@ -1,5 +1,5 @@
 pkgname=hyprworks
-pkgver=0.4.1
+pkgver=0.4.2
 pkgrel=1
 
 pkgdesc='Lua desktop shell toolkit for Hyprland'
@@ -38,14 +38,14 @@ optdepends=(
     'hyprland: workspace integration and global shortcuts'
     'pulse-native-provider: audio control'
     'upower: power and battery information'
-    'xdg-desktop-portal: ScreenCast portal integration'
+    'xdg-desktop-portal: Settings and ScreenCast portal integration'
 )
 
 source=(
     "hyprworks-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz"
 )
 
-sha256sums=('6d93d41365ad9523dbc36edf1adc23cad21d19ef4a870cd4e880d42acf36b9d3')
+sha256sums=('b5b236f27c9ca4e41f70c672b25577680849279ae138c0f02f03cafa05cf884f')
 
 build() {
     export CXXFLAGS="${CXXFLAGS} -ffile-prefix-map=${srcdir}=."
