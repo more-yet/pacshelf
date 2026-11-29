@@ -1,5 +1,5 @@
 pkgname=hyprworks
-pkgver=0.4.3
+pkgver=0.4.4
 pkgrel=1
 
 pkgdesc='Lua desktop shell toolkit for Hyprland'
@@ -35,7 +35,9 @@ makedepends=(
 )
 
 optdepends=(
+    'bluez: Bluetooth state and pairing'
     'hyprland: workspace integration and global shortcuts'
+    'networkmanager: network state and Wi-Fi operations'
     'pulse-native-provider: audio control'
     'upower: power and battery information'
     'xdg-desktop-portal: desktop portal integration'
@@ -45,7 +47,7 @@ source=(
     "hyprworks-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz"
 )
 
-sha256sums=('bae88acf3c6989c741028a0cae2dadcdac6b6759b09febe1f5304153f7551f79')
+sha256sums=('244d970b968d74fd6ac562e51a3aa14b1c3cb0cdc349f3a76ac2ab06596ba754')
 
 build() {
     export CXXFLAGS="${CXXFLAGS} -ffile-prefix-map=${srcdir}=."
