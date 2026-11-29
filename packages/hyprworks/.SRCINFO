@@ -1,6 +1,6 @@
 pkgbase = hyprworks
 	pkgdesc = Lua desktop shell toolkit for Hyprland
-	pkgver = 0.4.4
+	pkgver = 0.4.5
 	pkgrel = 1
 	url = https://github.com/more-yet/hyprworks
 	arch = x86_64
@@ -34,7 +34,7 @@ pkgbase = hyprworks
 	optdepends = upower: power and battery information
 	optdepends = xdg-desktop-portal: desktop portal integration
 	options = !debug
-	source = hyprworks-0.4.4.tar.gz::https://github.com/more-yet/hyprworks/archive/refs/tags/v0.4.4.tar.gz
-	sha256sums = 244d970b968d74fd6ac562e51a3aa14b1c3cb0cdc349f3a76ac2ab06596ba754
+	source = hyprworks-0.4.5.tar.gz::https://github.com/more-yet/hyprworks/archive/refs/tags/v0.4.5.tar.gz
+	sha256sums = bd78efab535bb3add71bd18c1f2297855451caf1cf095fd492e04ae2c05ce1d5
 
 pkgname = hyprworks
