@@ -1,6 +1,6 @@
 pkgbase = hyprworks
 	pkgdesc = Lua desktop shell toolkit for Hyprland
-	pkgver = 0.4.8
+	pkgver = 0.4.9
 	pkgrel = 1
 	url = https://github.com/more-yet/hyprworks
 	arch = x86_64
@@ -10,7 +10,7 @@ pkgbase = hyprworks
 	makedepends = cmake>=4.5
 	makedepends = ninja
 	makedepends = pkgconf
-	makedepends = wayland-protocols>=1.45
+	makedepends = wayland-protocols>=1.50
 	depends = cairo
 	depends = ffmpeg
 	depends = glib2>=2.90.1
@@ -38,7 +38,7 @@ pkgbase = hyprworks
 	optdepends = upower: power and battery information
 	optdepends = xdg-desktop-portal: desktop portal integration
 	options = !debug
-	source = hyprworks-0.4.8.tar.gz::https://github.com/more-yet/hyprworks/archive/refs/tags/v0.4.8.tar.gz
-	sha256sums = bf068c2b7e96fbfe0c2e5abaa86ad2d774bc832b84511131bd363f553796fbf8
+	source = hyprworks-0.4.9.tar.gz::https://github.com/more-yet/hyprworks/archive/refs/tags/v0.4.9.tar.gz
+	sha256sums = d58c71bcae536860aead9e0c529fb8745dcfc9ed4c854d8e644e8cc1b3837e64
 
 pkgname = hyprworks
