@@ -1,5 +1,5 @@
 pkgname=hyprworks
-pkgver=0.4.7
+pkgver=0.4.8
 pkgrel=1
 
 pkgdesc='Lua desktop shell toolkit for Hyprland'
@@ -51,7 +51,7 @@ source=(
     "hyprworks-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz"
 )
 
-sha256sums=('70e609b92932771343436322f95e31f8ca1809b57243d3427873a24e9126e089')
+sha256sums=('bf068c2b7e96fbfe0c2e5abaa86ad2d774bc832b84511131bd363f553796fbf8')
 
 build() {
     export CXXFLAGS="${CXXFLAGS} -ffile-prefix-map=${srcdir}=."
