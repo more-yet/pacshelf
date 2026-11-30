@@ -1,5 +1,5 @@
 pkgname=hyprworks
-pkgver=0.4.5
+pkgver=0.4.6
 pkgrel=1
 
 pkgdesc='Lua desktop shell toolkit for Hyprland'
@@ -10,9 +10,11 @@ options=('!debug')
 
 depends=(
     'cairo'
+    'ffmpeg'
     'glib2>=2.90.1'
     'glibc'
     'json-c>=0.19'
+    'libcups>=2:2.4'
     'libgcc'
     'libpipewire>=1:1.4'
     'libpng'
@@ -47,7 +49,7 @@ source=(
     "hyprworks-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz"
 )
 
-sha256sums=('bd78efab535bb3add71bd18c1f2297855451caf1cf095fd492e04ae2c05ce1d5')
+sha256sums=('8209db8e29e9dbcb5ac49350ece9d41a4979fdd048f9e98dac707d54cd9e4be1')
 
 build() {
     export CXXFLAGS="${CXXFLAGS} -ffile-prefix-map=${srcdir}=."
