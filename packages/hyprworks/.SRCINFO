@@ -1,6 +1,6 @@
 pkgbase = hyprworks
 	pkgdesc = Native runtime for building Hyprland desktops in Lua
-	pkgver = 0.5.0
+	pkgver = 0.5.1
 	pkgrel = 1
 	url = https://github.com/more-yet/hyprworks
 	arch = x86_64
@@ -26,6 +26,7 @@ pkgbase = hyprworks
 	depends = libcups>=2:2.4
 	depends = libei>=1.4
 	depends = libgcc
+	depends = libgpg-error
 	depends = libjpeg-turbo>=3.0
 	depends = libpipewire>=1:1.4
 	depends = libpng
@@ -52,7 +53,7 @@ pkgbase = hyprworks
 	depends = wireplumber
 	depends = xdg-desktop-portal
 	options = !debug
-	source = hyprworks-0.5.0.tar.gz::https://github.com/more-yet/hyprworks/archive/refs/tags/v0.5.0.tar.gz
-	sha256sums = 3ab0d7309588adc2f36ab82ffe82bde3032d2fb59446150e06ad0d4637b9729f
+	source = hyprworks-0.5.1.tar.gz::https://github.com/more-yet/hyprworks/archive/refs/tags/v0.5.1.tar.gz
+	sha256sums = 3141b419ce3fe3fcc492cd5da4c8e0529ae54d8909cd0f783cdc23b5376d5946
 
 pkgname = hyprworks
