@@ -1,5 +1,5 @@
 pkgname=hyprworks
-pkgver=0.5.1
+pkgver=0.5.2
 pkgrel=1
 
 pkgdesc='Native runtime for building Hyprland desktops in Lua'
@@ -63,7 +63,7 @@ source=(
     "hyprworks-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz"
 )
 
-sha256sums=('3141b419ce3fe3fcc492cd5da4c8e0529ae54d8909cd0f783cdc23b5376d5946')
+sha256sums=('5dd1808ae8b7e0163ada4e8d188ef3998dbebfd805eb5b436ff7fb8217d7eb1f')
 
 build() {
     export CXXFLAGS="${CXXFLAGS} -ffile-prefix-map=${srcdir}=."
