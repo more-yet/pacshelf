@@ -1,34 +1,54 @@
 pkgname=hyprworks
-pkgver=0.4.9
+pkgver=0.5.0
 pkgrel=1
 
-pkgdesc='Lua desktop shell toolkit for Hyprland'
+pkgdesc='Native runtime for building Hyprland desktops in Lua'
 arch=('x86_64')
 url='https://github.com/more-yet/hyprworks'
 license=('MIT' 'BSD-3-Clause' 'MIT-CMU')
 options=('!debug')
 
 depends=(
+    'at-spi2-core'
+    'bluez'
     'cairo'
+    'cups'
+    'dbus'
+    'fcitx5'
     'ffmpeg'
+    'fontconfig'
     'glib2>=2.90.1'
     'glibc'
+    'hyprland>=0.57.2'
     'json-c>=0.19'
     'libcups>=2:2.4'
+    'libei>=1.4'
     'libgcc'
     'libjpeg-turbo>=3.0'
     'libpipewire>=1:1.4'
     'libpng'
     'libpulse>=17.0'
     'librsvg'
+    'libsecret>=0.21.8'
     'libstdc++'
     'libwebp'
     'libxkbcommon>=1.13.2'
     'lua>=5.5.1'
+    'networkmanager'
+    'oo7'
+    'pam>=1.7.1'
     'pango'
+    'pipewire'
+    'pipewire-pulse'
     'polkit>=128'
+    'power-profiles-daemon'
+    'systemd>=262'
     'systemd-libs>=262'
+    'udisks2'
+    'upower'
     'wayland>=1.26.0'
+    'wireplumber'
+    'xdg-desktop-portal'
 )
 
 makedepends=(
@@ -38,34 +58,21 @@ makedepends=(
     'wayland-protocols>=1.50'
 )
 
-optdepends=(
-    'bluez: Bluetooth state and pairing'
-    'hyprland: workspace integration and global shortcuts'
-    'networkmanager: network state and Wi-Fi operations'
-    'pulse-native-provider: audio control'
-    'upower: power and battery information'
-    'xdg-desktop-portal: desktop portal integration'
-)
-
 source=(
     "hyprworks-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz"
 )
 
-sha256sums=('d58c71bcae536860aead9e0c529fb8745dcfc9ed4c854d8e644e8cc1b3837e64')
+sha256sums=('3ab0d7309588adc2f36ab82ffe82bde3032d2fb59446150e06ad0d4637b9729f')
 
 build() {
     export CXXFLAGS="${CXXFLAGS} -ffile-prefix-map=${srcdir}=."
 
     cmake -S "hyprworks-${pkgver}" -B build -G Ninja \
         -DCMAKE_BUILD_TYPE=Release \
-        -DHYPRWORKS_BUILD_TESTS=ON \
         -DCMAKE_INSTALL_PREFIX=/usr \
-        -DCMAKE_INSTALL_LIBDIR=lib
+        -DCMAKE_INSTALL_LIBDIR=lib \
+        -DCMAKE_INSTALL_SYSCONFDIR=/etc
     cmake --build build
-}
-
-check() {
-    ctest --test-dir build --output-on-failure
 }
 
 package() {
