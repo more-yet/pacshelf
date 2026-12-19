@@ -1,5 +1,5 @@
 pkgname=openai-chatgpt
-pkgver=26.1120.41243
+pkgver=26.1215.41732
 pkgrel=1
 
 pkgdesc='Runtime installer for the official ChatGPT desktop app'
@@ -75,7 +75,7 @@ noextract=("${_deb}")
 sha256sums=('a65ab81dd690b05fd449025a3d9554f096b343cfda07cf2cbb5338341c68656c'
             '314abf317aaefebf47963356029f55319f5e43936848c270d0ad2c691d9edc1a'
             '6642f9005eabe54f989541fb8dec6251cf57dde29f3170f8b49e28069f6a55ec'
-            '3baa1e745a5a3f59f917e92f25b9edf1284a0306b75f1f2e360a766df38b8b23')
+            '35f490c7ccc48228f34078d1f226149cd768b306c2015d8e0538b11101041ba1')
 
 package() {
     local deb_size
