@@ -1,5 +1,5 @@
 pkgname=hyprworks
-pkgver=0.7.0
+pkgver=0.7.1
 pkgrel=1
 
 pkgdesc='Native runtime for building Hyprland desktops in Lua'
@@ -63,14 +63,15 @@ makedepends=(
 
 optdepends=(
     'accountsservice: user account management'
-    'gvfs: trash browsing and restoration'
+    'gsettings-desktop-schemas: GNOME appearance settings'
+    'gvfs: trash browsing, restoration and permanent deletion'
 )
 
 source=(
     "hyprworks-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz"
 )
 
-sha256sums=('ce172538a769ed8f160dd2fe58cf3e4d0da00561d18029989c68110fd44d0846')
+sha256sums=('a9f8ac6c6dbfd97f394db16ea044ae51d92bb6770b95b833c9ce9854fb9f74f2')
 
 build() {
     export CXXFLAGS="${CXXFLAGS} -ffile-prefix-map=${srcdir}=."
