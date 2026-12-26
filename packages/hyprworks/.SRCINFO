@@ -1,6 +1,6 @@
 pkgbase = hyprworks
 	pkgdesc = Native runtime for building Hyprland desktops in Lua
-	pkgver = 0.7.0
+	pkgver = 0.7.1
 	pkgrel = 1
 	url = https://github.com/more-yet/hyprworks
 	arch = x86_64
@@ -55,9 +55,10 @@ pkgbase = hyprworks
 	depends = wireplumber
 	depends = xdg-desktop-portal
 	optdepends = accountsservice: user account management
-	optdepends = gvfs: trash browsing and restoration
+	optdepends = gsettings-desktop-schemas: GNOME appearance settings
+	optdepends = gvfs: trash browsing, restoration and permanent deletion
 	options = !debug
-	source = hyprworks-0.7.0.tar.gz::https://github.com/more-yet/hyprworks/archive/refs/tags/v0.7.0.tar.gz
-	sha256sums = ce172538a769ed8f160dd2fe58cf3e4d0da00561d18029989c68110fd44d0846
+	source = hyprworks-0.7.1.tar.gz::https://github.com/more-yet/hyprworks/archive/refs/tags/v0.7.1.tar.gz
+	sha256sums = a9f8ac6c6dbfd97f394db16ea044ae51d92bb6770b95b833c9ce9854fb9f74f2
 
 pkgname = hyprworks
