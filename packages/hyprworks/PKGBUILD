@@ -1,5 +1,5 @@
 pkgname=hyprworks
-pkgver=1.2.0
+pkgver=1.3.0
 pkgrel=1
 
 pkgdesc='C++23 runtime for Lua applications on Linux and Hyprland'
@@ -67,7 +67,7 @@ source=(
     "hyprworks-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz"
 )
 
-sha256sums=('208c9343e1ad3ec99bf5e885fc2f7f1ca8a2e969cf2d32b94b9d970288cb5545')
+sha256sums=('fc4e3e77bf41889762be8ae6d4bc390ae21db7f3d2f0a979c2a6fcf5c5514013')
 
 build() {
     export CXXFLAGS="${CXXFLAGS} -ffile-prefix-map=${srcdir}=."
