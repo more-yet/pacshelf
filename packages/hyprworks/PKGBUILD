@@ -1,5 +1,5 @@
 pkgname=hyprworks
-pkgver=2.0.1
+pkgver=2.1.0
 pkgrel=1
 
 pkgdesc='C++23 runtime for Lua applications on Linux and Hyprland'
@@ -29,6 +29,7 @@ depends=(
     'libpulse>=17.0'
     'librsvg'
     'libsecret>=0.21.8'
+    'libsodium'
     'libstdc++'
     'libwebp'
     'libxkbcommon>=1.13.2'
@@ -36,6 +37,7 @@ depends=(
     'pam>=1.7.1'
     'pango'
     'polkit>=128'
+    'sqlite'
     'systemd>=262'
     'systemd-libs>=262'
     'wayland>=1.26.0'
@@ -54,7 +56,7 @@ optdepends=(
     'cups: local print server'
     'gvfs: trash browsing, restoration and permanent deletion'
     'networkmanager: network management'
-    'org.freedesktop.secrets: keyring operations'
+    'org.freedesktop.secrets: keyring operations and encrypted clipboard history'
     'pipewire: portal streaming'
     'power-profiles-daemon: power profile control'
     'pulse-native-provider: audio control and recording'
@@ -67,7 +69,7 @@ source=(
     "hyprworks-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz"
 )
 
-sha256sums=('221e26df2aaa5df043d151ae7e4991cdb1635f6d90c19082b48a4c9b61ddf5f3')
+sha256sums=('77a3d6bff669b5d4c0a711c8dde39eff48f182fc26ba6c1680f7411280f21c42')
 
 build() {
     export CXXFLAGS="${CXXFLAGS} -ffile-prefix-map=${srcdir}=."

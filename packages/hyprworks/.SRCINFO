@@ -1,6 +1,6 @@
 pkgbase = hyprworks
 	pkgdesc = C++23 runtime for Lua applications on Linux and Hyprland
-	pkgver = 2.0.1
+	pkgver = 2.1.0
 	pkgrel = 1
 	url = https://github.com/more-yet/hyprworks
 	arch = x86_64
@@ -31,6 +31,7 @@ pkgbase = hyprworks
 	depends = libpulse>=17.0
 	depends = librsvg
 	depends = libsecret>=0.21.8
+	depends = libsodium
 	depends = libstdc++
 	depends = libwebp
 	depends = libxkbcommon>=1.13.2
@@ -38,6 +39,7 @@ pkgbase = hyprworks
 	depends = pam>=1.7.1
 	depends = pango
 	depends = polkit>=128
+	depends = sqlite
 	depends = systemd>=262
 	depends = systemd-libs>=262
 	depends = wayland>=1.26.0
@@ -46,7 +48,7 @@ pkgbase = hyprworks
 	optdepends = cups: local print server
 	optdepends = gvfs: trash browsing, restoration and permanent deletion
 	optdepends = networkmanager: network management
-	optdepends = org.freedesktop.secrets: keyring operations
+	optdepends = org.freedesktop.secrets: keyring operations and encrypted clipboard history
 	optdepends = pipewire: portal streaming
 	optdepends = power-profiles-daemon: power profile control
 	optdepends = pulse-native-provider: audio control and recording
@@ -54,7 +56,7 @@ pkgbase = hyprworks
 	optdepends = upower: battery and power monitoring
 	optdepends = xdg-desktop-portal: portal frontend
 	options = !debug
-	source = hyprworks-2.0.1.tar.gz::https://github.com/more-yet/hyprworks/archive/refs/tags/v2.0.1.tar.gz
-	sha256sums = 221e26df2aaa5df043d151ae7e4991cdb1635f6d90c19082b48a4c9b61ddf5f3
+	source = hyprworks-2.1.0.tar.gz::https://github.com/more-yet/hyprworks/archive/refs/tags/v2.1.0.tar.gz
+	sha256sums = 77a3d6bff669b5d4c0a711c8dde39eff48f182fc26ba6c1680f7411280f21c42
 
 pkgname = hyprworks
