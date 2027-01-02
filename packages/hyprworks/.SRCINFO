@@ -1,6 +1,6 @@
 pkgbase = hyprworks
 	pkgdesc = C++23 runtime for Lua applications on Linux and Hyprland
-	pkgver = 2.1.0
+	pkgver = 3.0.0
 	pkgrel = 1
 	url = https://github.com/more-yet/hyprworks
 	arch = x86_64
@@ -56,7 +56,7 @@ pkgbase = hyprworks
 	optdepends = upower: battery and power monitoring
 	optdepends = xdg-desktop-portal: portal frontend
 	options = !debug
-	source = hyprworks-2.1.0.tar.gz::https://github.com/more-yet/hyprworks/archive/refs/tags/v2.1.0.tar.gz
-	sha256sums = 77a3d6bff669b5d4c0a711c8dde39eff48f182fc26ba6c1680f7411280f21c42
+	source = hyprworks-3.0.0.tar.gz::https://github.com/more-yet/hyprworks/archive/refs/tags/v3.0.0.tar.gz
+	sha256sums = 13a28b00b6360b53cd67324790c146451f86a376fa6c33033cd2e8f0631774ab
 
 pkgname = hyprworks
