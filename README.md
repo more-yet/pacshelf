@@ -110,7 +110,7 @@ package files are immutable; changed builds need a new package release.
 | --- | --- |
 | [`aws-session-manager-plugin`](packages/aws-session-manager-plugin) | `1.2.936.0-1` |
 | [`hyprworks`](packages/hyprworks) | `2.0.1-1` |
-| [`openai-chatgpt`](packages/openai-chatgpt) | `26.1218.51550-1` |
+| [`openai-chatgpt`](packages/openai-chatgpt) | `26.1218.151242-1` |
 | [`proton-pass`](packages/proton-pass) | `1.46.0-1` |
 | [`slack`](packages/slack) | `4.53.304-1` |
 | [`vscodium`](packages/vscodium) | `1.143.17232-1` |
